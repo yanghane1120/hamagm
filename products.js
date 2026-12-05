@@ -683,6 +683,36 @@ const marketProducts = [
     amazonUrl: "https://link.amazon/B013tg6A4",
     videoId: "I74fgpjkpE8",
     videoTitle: "How do cats practice playing baseball?s"
+  },
+  {
+    id: "dell-chromebook-11-3100-v2",
+    category: "tech",
+    tag: "Laptops & Computing",
+    title: "Dell Chromebook 11 3100 11.6\" Chromebook - 1366 x 768 - Celeron N4020-4 GB RAM - 16 GB Flash Memory - Chrome OS - Intel HD Graphics - English (US) Keyboard - Bluetooth (Renewed)",
+    searchTerms: "dell chromebook 11 3100 11.6 celeron n4020 4gb ram 16gb chrome os renewed laptop",
+    amazonUrl: "https://link.amazon/B0ji1VUj3",
+    videoId: "VsOjEKNs5vc",
+    videoTitle: "Cat Toys Balls, Wool Yarn Balls with Bells for Indoor Cats, 6Pcs"
+  },
+  {
+    id: "pecute-cat-bubble-backpack",
+    category: "cat",
+    tag: "Cat Carriers",
+    title: "Pecute Cat Backpack Carrier,Large Space Cat Bubble Backpack,Ergonomic,Gray",
+    searchTerms: "pecute cat backpack carrier large space cat bubble backpack ergonomic gray pet travel carrier",
+    amazonUrl: "https://link.amazon/B00uSVhux",
+    videoId: "0eWTktpvV1M",
+    videoTitle: "He hissed TWICE at the new orange kitten… wait until you see what happened next 😭🐱❤️ #shorts"
+  },
+  {
+    id: "pavoi-14k-gold-cross-necklace",
+    category: "apparel",
+    tag: "Jewelry",
+    title: "PAVOI 14K Gold Plated Cubic Zirconia Cross Necklace for Women | Cross Faith Pendant Necklaces",
+    searchTerms: "pavoi 14k gold plated cubic zirconia cross necklace for women faith pendant jewelry gift",
+    amazonUrl: "https://link.amazon/B0dXCmT7H",
+    videoId: "NZjNqYDd9vQ",
+    videoTitle: "Mom caught him red-handed… wait till you see how he apologized 🥺💎 #shorts"
   }
 ];
 
