@@ -709,6 +709,12 @@
       height: 100%;
       border: 0;
     }
+    /* 官采澄日記：沿用共用推薦卡片，加入淡櫻粉品牌色 */
+    .novel-banner { background: linear-gradient(135deg, #fff1f5 0%, #ffffff 100%); border-color: #f5c9d8; }
+    .novel-banner .feature-badge, .novel-banner .feature-btn-primary { background: #a83e68; }
+    .novel-banner .feature-pill { background: #fce7f0; color: #96375b; }
+    .novel-banner .feature-btn-primary { box-shadow: 0 3px 10px rgba(168,62,104,.22); }
+    .novel-banner .feature-btn-primary:hover { background: #87304f; }
   </style>
 </head>
 <body>
@@ -806,6 +812,29 @@
         <a href="https://yanghane1120.github.io/catandwashington/" target="_blank" rel="noopener noreferrer" class="feature-btn-primary btn-orange" id="btnCwPortal">
           🌐 探索 CAT & WASHINGTON 官方網站 ➔
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 官采澄的日記：原創視覺小說推薦 -->
+  <section class="bottom-section" id="nameless-summer" style="margin-top: 30px;">
+    <div class="section-header">
+      <h2 class="section-heading-title" id="txtNovelTitle">🌸 Nameless Summer</h2>
+      <span class="section-sub" id="txtNovelSub">(Original story-driven visual novel · In development)</span>
+    </div>
+    <div class="feature-banner novel-banner">
+      <div class="feature-banner-head">
+        <span class="feature-badge" id="txtNovelBadge">Original game</span>
+        <h3 class="feature-banner-title" id="txtNovelBannerTitle">Nameless Summer — A rainy alley and an unnamed cat</h3>
+      </div>
+      <p class="feature-banner-text" id="txtNovelDesc">In Taichung, student Xia Weisheng lives alone near his high school. Between school, neighborhood streets and a calico cat, he encounters people with stories of their own. An original visual novel about youth, family and belonging.</p>
+      <div class="feature-pills-list">
+        <span class="feature-pill" id="txtNovelPill1">📖 School life & characters</span>
+        <span class="feature-pill" id="txtNovelPill2">🐾 Calico cats & everyday life</span>
+        <span class="feature-pill" id="txtNovelPill3">🎮 Visual novel · In development</span>
+      </div>
+      <div class="feature-cta-group">
+        <a href="https://yanghane1120.github.io/Nameless-Summer/index.html#story" target="_blank" rel="noopener noreferrer" class="feature-btn-primary" id="btnNovelPortal">🌐 Discover the story ➔</a>
       </div>
     </div>
   </section>
@@ -1084,6 +1113,15 @@
         cwPill2: "📜 幽默歷史與建國奇遇",
         cwPill3: "🔥 原創角色世界觀",
         btnCwPortal: "🌐 探索 CAT & WASHINGTON 官網 ➔",
+        novelTitle: "🌸 雨巷三花與無名之夏",
+        novelSub: "（原創劇情向視覺小說・製作中）",
+        novelBadge: "原創遊戲推薦",
+        novelBannerTitle: "雨巷三花與無名之夏 — 一條雨巷，一隻尚未命名的貓",
+        novelDesc: "在台中市區的蒙德高中，獨居的微生夏於校園、街巷與三花貓之間展開日常。青梅竹馬、直率的同學、重返校園的偶像，以及動物醫院裡的人們，各自有著不為人知的生活。這是一部關於青春、家庭與歸屬的原創視覺小說。",
+        novelPill1: "📖 校園青春與人物故事",
+        novelPill2: "🐾 三花貓與日常",
+        novelPill3: "🎮 原創 GALGAME・開發中",
+        novelButton: "🌐 走進故事・探索官方網站 ➔",
         xiaobiTitle: "🐰 小比兔官方專區：小白兔的廢物筆記",
         xiaobiSub: "(特別客座聯動 & 官方翻頁實體手帳)",
         badge: "官方 IP 入口",
@@ -1131,6 +1169,15 @@
         cwPill2: "📜 Historical Humors & Tales",
         cwPill3: "🔥 Original Character Lore",
         btnCwPortal: "🌐 Explore CAT & WASHINGTON Official ➔",
+        novelTitle: "🌸 Nameless Summer",
+        novelSub: "(Original story-driven visual novel · In development)",
+        novelBadge: "Original game",
+        novelBannerTitle: "Nameless Summer — A rainy alley and an unnamed cat",
+        novelDesc: "In Taichung, student Xia Weisheng lives alone near his high school. Between school, neighborhood streets and a calico cat, he encounters people with stories of their own. An original visual novel about youth, family and belonging.",
+        novelPill1: "📖 School life & characters",
+        novelPill2: "🐾 Calico cats & everyday life",
+        novelPill3: "🎮 Visual novel · In development",
+        novelButton: "🌐 Discover the story ➔",
         xiaobiTitle: "🐰 XiaoBi Rabbit: Little White Rabbit's Notes",
         xiaobiSub: "(Special Guest Appearance & Official Flipbook Series)",
         badge: "Official IP Portal",
@@ -1178,6 +1225,15 @@
         cwPill2: "📜 ユーモア歴史冒険ショート",
         cwPill3: "🔥 オリジナルキャラ設定",
         btnCwPortal: "🌐 CAT & WASHINGTON 公式へ ➔",
+        novelTitle: "🌸 雨巷三花與無名之夏",
+        novelSub: "（オリジナルビジュアルノベル・制作中）",
+        novelBadge: "オリジナルゲーム",
+        novelBannerTitle: "Nameless Summer — 雨の路地と名前のない猫",
+        novelDesc: "台中の高校に通う微生夏は、学校の近くで一人暮らしをしている。校園や街角、三毛猫との日常の中で、それぞれの事情を抱えた人々と出会う。青春、家族、居場所を描くオリジナルビジュアルノベル。",
+        novelPill1: "📖 学園生活と人物の物語",
+        novelPill2: "🐾 三毛猫と日常",
+        novelPill3: "🎮 ビジュアルノベル・制作中",
+        novelButton: "🌐 物語を読む・公式サイトへ ➔",
         xiaobiTitle: "🐰 小比（シャオビ）うさぎ公式：白うさぎの無駄遣いノート",
         xiaobiSub: "(スペシャルゲスト連動 & 公式パラパラ漫画ノート)",
         badge: "公式IPポータル",
@@ -1225,6 +1281,15 @@
         cwPill2: "📜 Historische Anekdoten & Humor",
         cwPill3: "🔥 Originelle Charaktere",
         btnCwPortal: "🌐 CAT & WASHINGTON besuchen ➔",
+        novelTitle: "🌸 Nameless Summer",
+        novelSub: "(Storybasierte Visual Novel · In Entwicklung)",
+        novelBadge: "Originalspiel",
+        novelBannerTitle: "Nameless Summer — Eine regnerische Gasse und eine namenlose Katze",
+        novelDesc: "Ein Schüler lebt allein in der Nähe seiner Schule in Taichung. Zwischen Schulalltag, Gassen und einer dreifarbigen Katze begegnet er Menschen mit eigenen Geschichten. Eine Visual Novel über Jugend, Familie und Zugehörigkeit.",
+        novelPill1: "📖 Schulalltag und Figuren",
+        novelPill2: "🐾 Dreifarbige Katzen und Alltag",
+        novelPill3: "🎮 Visual Novel · In Entwicklung",
+        novelButton: "🌐 Die Geschichte entdecken ➔",
         xiaobiTitle: "🐰 Hase XiaoBi: Das nutzlose Notizbuch",
         xiaobiSub: "(Sonderausgabe & Offizielles Daumenkino)",
         badge: "Offizielles Portal",
@@ -1272,6 +1337,15 @@
         cwPill2: "📜 Aventures & Humour Historique",
         cwPill3: "🔥 Histoire & Personnages",
         btnCwPortal: "🌐 Explorer CAT & WASHINGTON ➔",
+        novelTitle: "🌸 Nameless Summer",
+        novelSub: "(Visual novel narratif original · En développement)",
+        novelBadge: "Jeu original",
+        novelBannerTitle: "Nameless Summer — Une ruelle sous la pluie et un chat sans nom",
+        novelDesc: "Un lycéen vit seul près de son école à Taichung. Entre le lycée, les ruelles et un chat tricolore, il rencontre des personnes aux histoires singulières. Un visual novel sur la jeunesse, la famille et le sentiment d’appartenance.",
+        novelPill1: "📖 Vie scolaire et personnages",
+        novelPill2: "🐾 Chats tricolores et quotidien",
+        novelPill3: "🎮 Visual novel · En développement",
+        novelButton: "🌐 Découvrir l’histoire ➔",
         xiaobiTitle: "🐰 Lapin XiaoBi : Le carnet inutile",
         xiaobiSub: "(Apparition spéciale & Carnet flipbook officiel)",
         badge: "Portail Officiel",
@@ -1341,6 +1415,15 @@
       document.getElementById('cwPill2').textContent = d.cwPill2;
       document.getElementById('cwPill3').textContent = d.cwPill3;
       document.getElementById('btnCwPortal').textContent = d.btnCwPortal;
+      document.getElementById('txtNovelTitle').textContent = d.novelTitle;
+      document.getElementById('txtNovelSub').textContent = d.novelSub;
+      document.getElementById('txtNovelBadge').textContent = d.novelBadge;
+      document.getElementById('txtNovelBannerTitle').textContent = d.novelBannerTitle;
+      document.getElementById('txtNovelDesc').textContent = d.novelDesc;
+      document.getElementById('txtNovelPill1').textContent = d.novelPill1;
+      document.getElementById('txtNovelPill2').textContent = d.novelPill2;
+      document.getElementById('txtNovelPill3').textContent = d.novelPill3;
+      document.getElementById('btnNovelPortal').textContent = d.novelButton;
 
       // 小比兔 lazy life 語系文字更新
       document.getElementById('txtXiaobiSectionTitle').textContent = d.xiaobiTitle;
