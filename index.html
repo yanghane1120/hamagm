@@ -1467,35 +1467,17 @@
       const d = i18n[currentLang];
 
       pageItems.forEach(item => {
-        const hasVideo = (typeof item.videoId === 'string' && item.videoId.trim() !== '');
-        const storyBtnHtml = hasVideo ? `
-          <button type="button" class="story-btn" onclick="openStoryModal('${item.videoId}', '${(item.videoTitle || 'Story Preview').replace(/'/g, "\\'")}')">
-            ${d.watchStory}
-          </button>
-        ` : '';
-
-        // 獨立影片標題區塊（商品名稱下方、按鈕上方）
-        const videoTitleHtml = item.videoTitle ? `
-          <div class="card-video-title">
-            <span class="video-icon">🎬</span>
-            <span class="video-text">${item.videoTitle}</span>
-          </div>
-        ` : '';
-
-        const cardHtml = `
-          <div class="card" data-category="${item.category}">
-            <div class="card-content" style="padding-top: 24px;">
-              <span class="card-tag">${item.tag}</span>
-              <h3 class="card-title">${item.title}</h3>
-              ${videoTitleHtml}
-            </div>
-            <div class="card-action-wrap">
-              ${storyBtnHtml}
-              <a href="${item.amazonUrl}" target="_blank" rel="noopener noreferrer" class="card-btn">${d.viewAmazon}</a>
-            </div>
-          </div>
-        `;
-        container.insertAdjacentHTML('beforeend', cardHtml);
+        const tr = item.translations?.[currentLang] || {};
+        const title = tr.title || item.title;
+        const videoTitle = tr.videoTitle || item.videoTitle;
+        const card = document.createElement('div'); card.className='card'; card.dataset.category=item.category;
+        const content=document.createElement('div'); content.className='card-content'; content.style.paddingTop='24px';
+        const tag=document.createElement('span'); tag.className='card-tag'; tag.textContent=item.tag;
+        const h=document.createElement('h3'); h.className='card-title'; h.textContent=title; content.append(tag,h);
+        if(videoTitle){const v=document.createElement('div');v.className='card-video-title';v.textContent='🎬 '+videoTitle;content.append(v);}
+        const actions=document.createElement('div');actions.className='card-action-wrap';
+        if(item.videoId){const btn=document.createElement('button');btn.className='story-btn';btn.textContent=d.watchStory;btn.onclick=()=>openStoryModal(item.videoId,videoTitle||'Story Preview');actions.append(btn);}
+        const link=document.createElement('a');link.className='card-btn';link.textContent=d.viewAmazon;link.href=item.amazonUrl;link.target='_blank';link.rel='noopener noreferrer';actions.append(link);card.append(content,actions);container.append(card);
       });
 
       const loadBtn = document.getElementById('loadMoreBtn');
@@ -1506,7 +1488,7 @@
       if (typeof marketProducts === 'undefined' || !Array.isArray(marketProducts)) return;
       activeFilteredList = marketProducts.filter(item => {
         const matchesCategory = (currentFilterCategory === 'all' || item.category === currentFilterCategory);
-        const searchTarget = (item.title + ' ' + (item.searchTerms || '')).toLowerCase();
+        const searchTarget = (item.title + ' ' + (item.searchTerms || '') + ' ' + Object.values(item.translations || {}).map(t => t.title + ' ' + t.videoTitle).join(' ')).toLowerCase();
         return matchesCategory && searchTarget.includes(currentSearchQuery);
       });
       renderMarketCards(true);
