@@ -4,6 +4,17 @@
 // 1. 日常精選市集商品清單 (marketProducts)
 // ==========================================
 const marketProducts = [
+{
+  id: "amazon-basics-towel-set",
+  category: "home",
+  tag: "Bathroom Essentials",
+  title: "Amazon Basics 6-Piece Fade-Resistant 100% Cotton Towel Set for Bathroom, Soft and Absorbent, 2 Bath Towels, 2 Hand Towels, 2 Washcloths, Gray",
+  searchTerms: "amazon basics 6 piece fade resistant cotton towel set bathroom soft absorbent bath hand washcloths gray",
+  amazonUrl: "https://link.amazon/B02i8TEhv",
+  videoId: "lvC8C5LNkfE",
+  videoTitle: "Soft gray cotton towels so comfy, your cat will claim the whole stack.",
+  cover: "image-55a8635c.png"
+},
   {
     id: "f75",
     category: "tech",
