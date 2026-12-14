@@ -5,6 +5,39 @@
 // ==========================================
 const marketProducts = [
 {
+  id: "cat-toys-wool-yarn-balls",
+  category: "cat",
+  tag: "Cat Essentials",
+  title: "Cat Toys Balls, Wool Yarn Balls with Bells, 6Pcs",
+  searchTerms: "cat toys balls wool yarn balls bells indoor cats 6pcs",
+  amazonUrl: "https://link.amazon/B0bw4bvMk",
+  videoId: "rwpDVtVgyQg",
+  videoTitle: "He bought 6 yarn balls... the cat claimed every single one.",
+  cover: "cover-yarn-balls.jpg"
+},
+{
+  id: "keenray-bucket-towel-warmer-cl1",
+  category: "home",
+  tag: "Cozy Bathroom",
+  title: "Keenray Bucket Towel Warmer CL1",
+  searchTerms: "keenray bucket towel warmer cl1 bathroom warm towels",
+  amazonUrl: "https://link.amazon/B02xgtT2x",
+  videoId: "oRCd8j89Lw8",
+  videoTitle: "He bought a towel warmer... now the cat owns the warm towels.",
+  cover: "cover-towel-warmer.jpg"
+},
+{
+  id: "etekcity-smart-scale",
+  category: "care",
+  tag: "Health Tracking",
+  title: "Etekcity Smart Scale",
+  searchTerms: "etekcity smart scale health tracking weight bathroom scale",
+  amazonUrl: "https://link.amazon/B0hqJtPCe",
+  videoId: "qSWVu461toI",
+  videoTitle: "He stepped on the scale... the cat had other plans.",
+  cover: "cover-smart-scale.jpg"
+},
+  {
   id: "amazon-basics-towel-set",
   category: "home",
   tag: "Bathroom Essentials",
