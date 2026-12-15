@@ -5,7 +5,7 @@
 // ==========================================
 const marketProducts = [
 {
-  id: "cat-toys-wool-yarn-balls",
+  id: "pilates-bar-kit-pink", category: "home", tag: "Home Workout", title: "Pilates Bar Kit with Resistance Bands (Pink)", searchTerms: "pilates bar kit resistance bands pink home workout fitness", amazonUrl: "https://link.amazon/B0c8yBm6w", videoId: "gABhZPAB390", videoTitle: "My Cat Stole My Workout?!", cover: "cover-pilates-bar.jpg" }, { id: "cat-toys-wool-yarn-balls",
   category: "cat",
   tag: "Cat Essentials",
   title: "Cat Toys Balls, Wool Yarn Balls with Bells, 6Pcs",
